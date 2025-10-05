@@ -1,0 +1,8 @@
+﻿body{margin:0;background:#141414;color:#eaeaea;font-family:"Montserrat",sans-serif}
+.container{width:360px;margin:120px auto;background:#1f1f1f;padding:32px;border-radius:20px;text-align:center}
+.picture{width:88px;height:88px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 18px}
+.name{font-size:24px;font-weight:700;margin:0 0 4px}
+.location{color:#c4f82a;font-size:14px;font-weight:700;margin:0 0 18px}
+.slogan{color:#b3b3b3;font-size:14px;font-style:italic;margin:0 0 22px}
+.button{display:block;background:#262626;color:#eaeaea;text-decoration:none;padding:14px 0;border-radius:12px;margin:10px 0;width:100%;font-weight:700;text-align:center;box-sizing:border-box}
+.button:hover{opacity:.9}
